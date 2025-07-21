@@ -11,7 +11,6 @@ const apiClient = axios.create({
     'Content-Type': 'application/json',
     'Accept': 'application/json'
   },
-  timeout: 10000
 });
 
 // Intercepteur pour ajouter le token JWT à chaque requête

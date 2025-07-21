@@ -3,9 +3,13 @@
   <div class="stock-list">
     <h1 class="page-title">Toutes les Actions</h1>
     
-    <div v-if="isLoading" class="loading">
-      <div class="loading-spinner"></div>
-    </div>
+<div v-if="isLoading" class="loading">
+  <div class="loading-spinner"></div>
+  <div class="loading-text">
+    <p>Chargement des actions recommandées...</p>
+    <p>Cela peut prendre 1-2 minutes lors d'un premier chargement</p>
+  </div>
+</div>
     
     <div v-else-if="error" class="error-message">
       <p>{{ error }}</p>
@@ -513,8 +517,9 @@ export default {
 }
 
 .loading {
-  display: flex;
   justify-content: center;
+  display: flex;
+  flex-direction: column;
   align-items: center;
   min-height: 200px;
 }
