@@ -10,12 +10,17 @@
   
   <script>
   import NavBar from '@/components/NavBar.vue';
+  import { inject } from '@vercel/analytics';
   
   export default {
     name: 'App',
     components: {
       NavBar
-    }
+    },
+      mounted() {
+    // Initialise Vercel Analytics
+    inject();
+  }
   };
   </script>
   
